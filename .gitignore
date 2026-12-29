@@ -1,0 +1,13 @@
+# saem da montagem e dos testes
+dist/
+pronto/
+provas/
+# arte que serviu só para escolher o desenho
+arte/*.png
+arte/jogo.jpg
+# ferramentas de quem edita
+.claude/
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
